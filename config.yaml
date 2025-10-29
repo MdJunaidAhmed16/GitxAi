@@ -19,7 +19,7 @@ models:
 
 # API key storage
 keys:
-  gemini: 'AIzaSyAmKPBjFWQ1kWsN2LHIUlgBVlB4bmvWtdQ'
+  gemini: 'YOUR_API_KEY'
 
 # Global AI settings
 ai:
