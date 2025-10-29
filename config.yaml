@@ -1,0 +1,28 @@
+# The default provider to use for all commands
+provider: gemini
+
+# Model configurations
+models:
+  # OpenAI models
+  openai:
+    # We use gpt-4o-mini as it's cheaper and faster than gpt-4.1-mini
+    default: gpt-4o-mini
+    commit_model: gpt-4o-mini
+    summary_model: gpt-4o-mini
+
+  # Gemini models
+  gemini:
+    # Use the 'pro' model, which is excellent
+    default: gemini-1.5-pro-latest
+    commit_model: gemini-1.5-pro-latest
+    summary_model: gemini-1.5-pro-latest
+
+# API key storage
+keys:
+  gemini: 'AIzaSyAmKPBjFWQ1kWsN2LHIUlgBVlB4bmvWtdQ'
+
+# Global AI settings
+ai:
+  temperature: 0.4
+  # You can add more settings like timeout here
+  # timeout_seconds: 60
